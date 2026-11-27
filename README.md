@@ -4,10 +4,10 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#13](https://github.com/ayanworks/credo-ethr-module/pull/13) in [ayanworks/credo-ethr-module](https://github.com/ayanworks/credo-ethr-module)
-2. 🎉 Merged PR [#78](https://github.com/GLEIF-IT/vlei-verifier-workflows/pull/78) in [GLEIF-IT/vlei-verifier-workflows](https://github.com/GLEIF-IT/vlei-verifier-workflows)
-3. ℹ️ Assigned PR [#78](https://github.com/GLEIF-IT/vlei-verifier-workflows/pull/78) in [GLEIF-IT/vlei-verifier-workflows](https://github.com/GLEIF-IT/vlei-verifier-workflows)
-4. 💪 Opened PR [#78](https://github.com/GLEIF-IT/vlei-verifier-workflows/pull/78) in [GLEIF-IT/vlei-verifier-workflows](https://github.com/GLEIF-IT/vlei-verifier-workflows)
+1. ❗ Opened issue [#8797](https://github.com/kunchenguid/firstmate/issues/8797) in [kunchenguid/firstmate](https://github.com/kunchenguid/firstmate)
+2. ❌ Closed PR [#13](https://github.com/ayanworks/credo-ethr-module/pull/13) in [ayanworks/credo-ethr-module](https://github.com/ayanworks/credo-ethr-module)
+3. 🎉 Merged PR [#78](https://github.com/GLEIF-IT/vlei-verifier-workflows/pull/78) in [GLEIF-IT/vlei-verifier-workflows](https://github.com/GLEIF-IT/vlei-verifier-workflows)
+4. ℹ️ Assigned PR [#78](https://github.com/GLEIF-IT/vlei-verifier-workflows/pull/78) in [GLEIF-IT/vlei-verifier-workflows](https://github.com/GLEIF-IT/vlei-verifier-workflows)
 5. 🎉 Merged PR [#77](https://github.com/GLEIF-IT/vlei-verifier-workflows/pull/77) in [GLEIF-IT/vlei-verifier-workflows](https://github.com/GLEIF-IT/vlei-verifier-workflows)
 <!--END_SECTION:activity-->
 
